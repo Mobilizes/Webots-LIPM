@@ -1,0 +1,69 @@
+#VRML_SIM R2025a utf8
+
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackground.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/backgrounds/protos/TexturedBackgroundLight.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/objects/floors/protos/Floor.proto"
+EXTERNPROTO "https://raw.githubusercontent.com/cyberbotics/webots/R2025a/projects/robots/robotis/darwin-op/protos/RobotisOp2.proto"
+
+WorldInfo {
+  basicTimeStep 8
+}
+Viewpoint {
+  orientation -0.20882535185138487 0.014726516910632976 0.9778420639979784 3.0039095521390977
+  position 1.347328485973514 -0.17639793775511164 0.6935933043639609
+}
+TexturedBackground {
+}
+TexturedBackgroundLight {
+}
+Floor {
+}
+RobotisOp2 {
+  hidden position_0_0 1.6910697428119037e-11
+  hidden position_0_1 -8.317360862495603e-08
+  hidden position_0_2 8.309503275481046e-08
+  hidden position_0_3 0.7218681824019871
+  hidden position_0_4 -0.844739209678555
+  hidden linearVelocity_0 -5.791685774055794e-07 -2.4131681741531968e-08 -4.1149831124910203e-07
+  hidden angularVelocity_0 1.3388775290740312e-07 -5.0072474811280255e-06 1.190166607254803e-07
+  hidden rotation_10 0.5774169357816431 0.5773169330067103 0.5773169330067008 2.094400000158178
+  hidden position_10_0 0.17355551163588784
+  hidden rotation_11 1 0 0 0.6118444883641083
+  hidden rotation_15 0.5773564484469781 0.5773470827480128 0.5773472763242683 2.094414869211137
+  hidden position_15_0 -0.006144205311879717
+  hidden rotation_16 0 0 1 0.006144205311863551
+  hidden position_16_0 0.6312505486147355
+  hidden rotation_17 -1 0 0 0.6312505486147356
+  hidden position_17_0 -0.9292144054179037
+  hidden rotation_18 1 0 0 0.9292144054179035
+  hidden position_18_0 -0.5237390087283016
+  hidden rotation_19 -1 0 0 0.5237390087283017
+  hidden position_19_0 -0.013822648383198044
+  hidden rotation_20 0 0 -1 0.013822648383212557
+  hidden rotation_21 0.577326310175581 0.5773622721599946 0.5773622244876238 2.0944167395760287
+  hidden position_21_0 0.006143782840201718
+  hidden rotation_22 0 0 -1 0.00614378284021179
+  hidden position_22_0 -0.6312505470503605
+  hidden rotation_23 -1 0 0 0.6312505470503604
+  hidden position_23_0 0.9292144053879644
+  hidden rotation_24 1 0 0 0.9292144053879644
+  hidden position_24_0 0.5237378392931726
+  hidden rotation_25 -1 0 0 0.5237378392931729
+  hidden position_25_0 0.013822651040784043
+  hidden rotation_26 0 0 1 0.013822651040768415
+  hidden rotation_27 0.6735484521688985 0.6735484217219779 0.3044092741305916 2.5506581660873775
+  hidden position_27_0 0.30717788679696745
+  hidden rotation_28 0 0 1 0.4782221132030284
+  hidden position_28_0 -0.5160589509594959
+  hidden rotation_29 -0.9999999999999999 0 0 2.0868589509594955
+  hidden rotation_30 0.6829090897415228 0.6829092298428564 0.25936491463542527 2.6339356707561086
+  hidden position_30_0 -0.311785741066802
+  hidden rotation_31 0 0 -1 0.47361425893319176
+  hidden position_31_0 0.511451251868206
+  hidden rotation_32 -1 0 0 2.082251251868206
+  translation 0.07182208702665636 4.031824744989935e-06 0.31668103568486633
+  rotation -8.125738210520688e-05 0.9999999898057603 0.00011741259306050573 0.22584329757348653
+  name "taki"
+  controller "<extern>"
+  supervisor TRUE
+}

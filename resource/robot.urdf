@@ -1,0 +1,6 @@
+<?xml version="1.0" ?>
+<robot name="taki">
+    <webots>
+        <plugin type="mogikai::RobotDriver" />
+    </webots>
+</robot>
